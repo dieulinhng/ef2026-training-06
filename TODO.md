@@ -1,0 +1,2 @@
+- [ ] Xin ý kiến/gợi ý của mentor về câu 3_2, 3_3
+- [ ] 3 câu hỏi bullet point Ques 3
