@@ -1,2 +1,0 @@
-- làm các câu hỏi mở
-- check lại kết quả
